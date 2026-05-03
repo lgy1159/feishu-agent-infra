@@ -1,0 +1,6 @@
+.env
+*.jsonl
+/runtime/
+__pycache__/
+*.pyc
+.DS_Store

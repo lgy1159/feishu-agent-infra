@@ -1,0 +1,40 @@
+{
+  "command": {
+    "runtime": "claude",
+    "cwd": "/your/project/agents/command",
+    "chat_id": "oc_your_feishu_chat_id",
+    "chat_name": "Command Center",
+    "purpose": "Main command center agent",
+    "inbox": "/your/project/runtime/inbox_command.jsonl",
+    "auto_resume": true
+  },
+  "research": {
+    "runtime": "claude",
+    "cwd": "/your/project/agents/research",
+    "chat_id": "oc_your_feishu_chat_id_2",
+    "chat_name": "Research Group",
+    "purpose": "Research assistant",
+    "inbox": "/your/project/runtime/inbox_research.jsonl",
+    "auto_resume": true
+  },
+  "research-codex": {
+    "runtime": "codex",
+    "cwd": "/your/project/agents/research-codex",
+    "chat_id": "oc_your_feishu_chat_id_2",
+    "chat_name": "Research Group",
+    "purpose": "Independent code review (Codex)",
+    "inbox": "/your/project/runtime/inbox_research_codex.jsonl",
+    "auto_resume": false
+  },
+  "ops-remote": {
+    "runtime": "claude-ssh",
+    "cwd": "/your/project/agents/ops",
+    "chat_id": "oc_your_feishu_chat_id_3",
+    "chat_name": "Ops Group",
+    "purpose": "Remote ops agent on VPS",
+    "inbox": "/your/project/runtime/inbox_ops.jsonl",
+    "auto_resume": false,
+    "ssh_host": "user@your-vps-ip",
+    "ssh_remote_cwd": "/remote/path/agents/ops"
+  }
+}

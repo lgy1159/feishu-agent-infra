@@ -1,0 +1,7 @@
+# src/ — core infrastructure
+# feishu_dispatcher.py    Message router (kqueue listener + terminal injection)
+# feishu_watchdog.py      Health monitor + auto-replay on timeout
+# feishu_reconciler.py    Pane crash detection + resume relaunch
+# feishu_stream_helper.py Agent SDK (cards, lease, quota)
+# feishu_forward_guard.py Loop prevention + routing
+# wezterm_adapter.py      WezTerm pane abstraction layer
